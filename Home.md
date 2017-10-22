@@ -1,0 +1,1 @@
+Welcome to the SakuraYing.github.io wiki!
